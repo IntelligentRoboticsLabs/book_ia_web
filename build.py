@@ -27,7 +27,7 @@ PDF_NAME = 'inteligencia-artificial-libro.pdf'
 COVER = 'img/portada.jpg'
 
 TITLE = 'Inteligencia Artificial — Libro de texto universitario, diapositivas y prácticas'
-DESCRIPTION = ('Inteligencia Artificial es un libro de texto universitario gratuito, en español, que '
+DESCRIPTION = ('Inteligencia Artificial es un libro de texto universitario abierto, en español, que '
                'recorre agentes, búsqueda, heurísticas, lógica, representación del conocimiento, '
                'razonamiento probabilístico, redes bayesianas, HMM, decisión y MDP, y llega a los '
                'modelos fundacionales, los LLM y los agentes modernos. Con diapositivas y prácticas.')
@@ -45,7 +45,7 @@ INTRO = ('Un libro de texto para una asignatura introductoria de Inteligencia Ar
          'debe resolver cualquier sistema inteligente: percibir, representar, razonar, predecir, '
          'decidir y actuar. Desde la búsqueda y la lógica hasta la probabilidad, los procesos de '
          'decisión de Markov y los <strong>modelos fundacionales</strong>, cada técnica se presenta '
-         'como una forma distinta de responder a las mismas preguntas. Gratuito, en español, con '
+         'como una forma distinta de responder a las mismas preguntas. Abierto, en español, con '
          'diapositivas para cada tema y prácticas en Python.')
 
 ABOUT_H = '¿De qué trata este libro?'
@@ -160,8 +160,8 @@ FAQ = [
     ('¿Qué conocimientos previos necesito?', 'Programación, algoritmos y estructuras de datos. El '
      'formalismo matemático (lógica, probabilidad, decisión) se introduce progresivamente en cada '
      'tema.'),
-    ('¿Se puede descargar el libro?', 'Sí. El PDF del libro y las diapositivas se descargan '
-     'gratuitamente desde esta página y se pueden compartir bajo la licencia CC BY-NC-ND 4.0.'),
+    ('¿Se puede descargar el libro?', 'Sí. Es un libro abierto: el PDF del libro y las '
+     'diapositivas se descargan desde esta página y se pueden compartir bajo la licencia CC BY-NC-ND 4.0.'),
     ('¿Hay diapositivas y prácticas?', 'Sí. Hay una presentación por tema, con las ilustraciones '
      'del libro, y cinco prácticas en Python sobre el escenario CasaRobot, con enunciados, código '
      'de partida y autograder.'),
