@@ -11,7 +11,7 @@ import json
 import os
 
 BASE = 'https://intelligentroboticslab.gsyc.urjc.es/book_ia_web/'
-AUTHOR_URL = 'https://servicios.urjc.es/pdi/ver/francisco.rico'
+AUTHOR_URL = 'https://fmrico.github.io/'
 LAB_URL = 'https://intelligentroboticslab.gsyc.urjc.es/'
 LICENSE_URL = 'https://creativecommons.org/licenses/by-nc-nd/4.0/'
 PRACTICAS_URL = 'https://github.com/Docencia-fmrico/Practicas_IA_2026_enunciados'
