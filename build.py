@@ -324,6 +324,7 @@ def page():
       <a href="#contenido">Contenido</a>
       <a href="#diapositivas">Diapositivas</a>
       <a href="#practicas">Prácticas</a>
+      <a href="{PRACTICAS_URL}" target="_blank" rel="noopener">Enunciados &#8599;</a>
     </nav>
   </div>
 </header>
@@ -348,7 +349,7 @@ def page():
       <div class="hero-actions">
         <a class="button" href="{PDF}" download="{PDF_NAME}">&#8595;&nbsp; Descargar el libro (PDF)</a>
         <a class="button button-secondary" href="#diapositivas">Diapositivas</a>
-        <a class="button button-secondary" href="#practicas">Prácticas</a>
+        <a class="button button-gold" href="{PRACTICAS_URL}" target="_blank" rel="noopener">Enunciados en GitHub &#8599;</a>
       </div>
     </div>
   </div>
