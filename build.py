@@ -108,8 +108,7 @@ PARTS = [
 SLIDES_H = 'Diapositivas'
 SLIDES_INTRO = ('Una presentación por tema, con las mismas ilustraciones del libro. Haz clic en una '
                 'diapositiva para descargar su PDF.')
-SLIDES = ['Presentación de la asignatura',
-          'Inteligencia Artificial: sistemas que perciben, razonan y actúan',
+SLIDES = ['Inteligencia Artificial: sistemas que perciben, razonan y actúan',
           'Agentes, entornos y toma de decisiones',
           'Resolver problemas mediante búsqueda',
           'Búsqueda informada y heurísticas',
@@ -247,10 +246,10 @@ def page():
         '\n'.join(f'          <li>{esc(c)}</li>' for c in cs) + '\n        </ul>\n      </div>'
         for t, cs in PARTS)
     slides = []
-    for n, t in enumerate(SLIDES):
+    for n, t in enumerate(SLIDES, 1):
         nn = f'{n:02d}'
         pdf, img = SLIDE_PDF.format(nn=nn), SLIDE_IMG.format(nn=nn)
-        label = 'Presentación' if n == 0 else f'Tema {n}'
+        label = f'Tema {n}'
         slides.append(f'''      <div class="slide-card">
         <a href="{pdf}" download="{os.path.basename(pdf)}">
           <img class="slide-thumbnail" src="{img}" alt="{attr(f'Primera diapositiva: {t}')}" loading="lazy" width="640" height="361" />
@@ -438,7 +437,7 @@ function copyBibtex() {{
 
 
 def sitemap():
-    files = [PDF] + [SLIDE_PDF.format(nn=f'{n:02d}') for n in range(len(SLIDES))]
+    files = [PDF] + [SLIDE_PDF.format(nn=f'{n:02d}') for n in range(1, len(SLIDES) + 1)]
     urls = [f'  <url>\n    <loc>{BASE}</loc>\n    <lastmod>{UPDATED}</lastmod>\n  </url>']
     urls += [f'  <url>\n    <loc>{BASE}{p}</loc>\n    <lastmod>{UPDATED}</lastmod>\n  </url>'
              for p in files]
