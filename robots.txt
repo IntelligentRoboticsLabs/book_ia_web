@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://intelligentroboticslabs.github.io/book_ia_web/sitemap.xml

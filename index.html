@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Inteligencia Artificial — Libro de texto universitario, diapositivas y prácticas</title>
+  <meta name="description" content="Inteligencia Artificial es un libro de texto universitario gratuito, en español, que recorre agentes, búsqueda, heurísticas, lógica, representación del conocimiento, razonamiento probabilístico, redes bayesianas, HMM, decisión y MDP, y llega a los modelos fundacionales, los LLM y los agentes modernos. Con diapositivas y prácticas." />
+  <meta name="keywords" content="inteligencia artificial, libro inteligencia artificial, libro IA, IA en español, agentes inteligentes, búsqueda, A*, heurísticas, lógica proposicional, lógica de primer orden, grafos de conocimiento, razonamiento probabilístico, redes bayesianas, HMM, filtrado, MDP, value iteration, utilidad, modelos fundacionales, LLM, Transformers, RAG, agentes basados en LLM, world models, diapositivas, prácticas, robótica" />
+  <meta name="author" content="Francisco Martín Rico, Esther Aguado González" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#0b1f38" />
+
+  <link rel="canonical" href="https://intelligentroboticslabs.github.io/book_ia_web/" />
+  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png" />
+  <link rel="apple-touch-icon" href="img/favicon-180.png" />
+
+  <meta property="og:type" content="book" />
+  <meta property="og:site_name" content="Inteligencia Artificial" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:title" content="Inteligencia Artificial — Libro de texto universitario, diapositivas y prácticas" />
+  <meta property="og:description" content="Inteligencia Artificial es un libro de texto universitario gratuito, en español, que recorre agentes, búsqueda, heurísticas, lógica, representación del conocimiento, razonamiento probabilístico, redes bayesianas, HMM, decisión y MDP, y llega a los modelos fundacionales, los LLM y los agentes modernos. Con diapositivas y prácticas." />
+  <meta property="og:url" content="https://intelligentroboticslabs.github.io/book_ia_web/" />
+  <meta property="og:image" content="https://intelligentroboticslabs.github.io/book_ia_web/img/social-card.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Portada del libro Inteligencia Artificial" />
+  <meta property="book:author" content="Francisco Martín Rico" />
+  <meta property="book:author" content="Esther Aguado González" />
+  <meta property="book:release_date" content="2026" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Inteligencia Artificial — Libro de texto universitario, diapositivas y prácticas" />
+  <meta name="twitter:description" content="Inteligencia Artificial es un libro de texto universitario gratuito, en español, que recorre agentes, búsqueda, heurísticas, lógica, representación del conocimiento, razonamiento probabilístico, redes bayesianas, HMM, decisión y MDP, y llega a los modelos fundacionales, los LLM y los agentes modernos. Con diapositivas y prácticas." />
+  <meta name="twitter:image" content="https://intelligentroboticslabs.github.io/book_ia_web/img/social-card.jpg" />
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://intelligentroboticslabs.github.io/book_ia_web/#website",
+      "url": "https://intelligentroboticslabs.github.io/book_ia_web/",
+      "name": "Inteligencia Artificial",
+      "inLanguage": "es"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://intelligentroboticslabs.github.io/book_ia_web/#book",
+      "name": "Inteligencia Artificial",
+      "headline": "Libro de texto universitario de Inteligencia Artificial",
+      "url": "https://intelligentroboticslabs.github.io/book_ia_web/",
+      "image": "https://intelligentroboticslabs.github.io/book_ia_web/img/portada.jpg",
+      "description": "Inteligencia Artificial es un libro de texto universitario gratuito, en español, que recorre agentes, búsqueda, heurísticas, lógica, representación del conocimiento, razonamiento probabilístico, redes bayesianas, HMM, decisión y MDP, y llega a los modelos fundacionales, los LLM y los agentes modernos. Con diapositivas y prácticas.",
+      "inLanguage": "es",
+      "bookFormat": "https://schema.org/EBook",
+      "numberOfPages": 426,
+      "version": "0.1.0",
+      "datePublished": "2026",
+      "dateModified": "2026-12-04",
+      "isAccessibleForFree": true,
+      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "encodingFormat": "application/pdf",
+      "keywords": "inteligencia artificial, libro inteligencia artificial, libro IA, IA en español, agentes inteligentes, búsqueda, A*, heurísticas, lógica proposicional, lógica de primer orden, grafos de conocimiento, razonamiento probabilístico, redes bayesianas, HMM, filtrado, MDP, value iteration, utilidad, modelos fundacionales, LLM, Transformers, RAG, agentes basados en LLM, world models, diapositivas, prácticas, robótica",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Francisco Martín Rico",
+          "url": "https://servicios.urjc.es/pdi/ver/francisco.rico",
+          "affiliation": {
+            "@type": "Organization",
+            "name": "Universidad Rey Juan Carlos"
+          }
+        },
+        {
+          "@type": "Person",
+          "name": "Esther Aguado González",
+          "affiliation": {
+            "@type": "Organization",
+            "name": "Universidad Rey Juan Carlos"
+          }
+        }
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "name": "Intelligent Robotics Lab",
+        "url": "https://intelligentroboticslab.gsyc.urjc.es/"
+      },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Inteligencia artificial"
+        },
+        {
+          "@type": "Thing",
+          "name": "Agentes inteligentes"
+        },
+        {
+          "@type": "Thing",
+          "name": "Búsqueda"
+        },
+        {
+          "@type": "Thing",
+          "name": "Razonamiento probabilístico"
+        },
+        {
+          "@type": "Thing",
+          "name": "Procesos de decisión de Markov"
+        },
+        {
+          "@type": "Thing",
+          "name": "Modelos fundacionales"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://intelligentroboticslabs.github.io/book_ia_web/#faq",
+      "inLanguage": "es",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿A quién va dirigido el libro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A estudiantes de una asignatura introductoria de Inteligencia Artificial en grados de informática, ingeniería o robótica, y a cualquiera que quiera entender los fundamentos de la IA más allá de una tecnología concreta."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué conocimientos previos necesito?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Programación, algoritmos y estructuras de datos. El formalismo matemático (lógica, probabilidad, decisión) se introduce progresivamente en cada tema."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se puede descargar el libro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. El PDF del libro y las diapositivas se descargan gratuitamente desde esta página y se pueden compartir bajo la licencia CC BY-NC-ND 4.0."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Hay diapositivas y prácticas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Hay una presentación por tema, con las ilustraciones del libro, y cinco prácticas en Python sobre el escenario CasaRobot, con enunciados, código de partida y autograder."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Trata los modelos de lenguaje y la IA generativa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. El último capítulo cubre redes neuronales, representaciones aprendidas, modelos fundacionales, Transformers, RAG, tool calling, agentes basados en LLM y world models, y los conecta con los fundamentos del resto del libro."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Es un libro de machine learning?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. El aprendizaje automático aparece como uno de los mecanismos de un sistema inteligente: qué puede aprender un sistema y cómo se integra lo aprendido con el razonamiento, la búsqueda o la decisión. Los algoritmos de entrenamiento corresponden a una asignatura específica."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué relación tiene con el libro de Russell y Norvig?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Es un libro independiente. Cada capítulo indica qué secciones de la tercera edición de Artificial Intelligence: A Modern Approach sirven para ampliar lo estudiado."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="header-brand">
+      <img src="img/logo_book.jpg" alt="" width="96" height="64" />
+      <div>
+        <div class="header-title">Inteligencia Artificial</div>
+        <div class="header-subtitle">Libro de texto universitario · Intelligent Robotics Lab · URJC</div>
+      </div>
+    </div>
+    <nav class="header-nav" aria-label="Secciones">
+      <a href="#contenido">Contenido</a>
+      <a href="#diapositivas">Diapositivas</a>
+      <a href="#practicas">Prácticas</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <div class="hero">
+    <div class="book-cover-wrapper">
+      <a class="book-cover-link" href="pdf/inteligencia-artificial-libro.pdf" download="inteligencia-artificial-libro.pdf">
+        <img src="img/portada.jpg" alt="Portada del libro Inteligencia Artificial" width="600" height="849" />
+      </a>
+      <p class="book-cover-hint">&#8595; Haz clic en la portada para descargar el PDF</p>
+    </div>
+
+    <div class="hero-info">
+      <h1>Inteligencia Artificial</h1>
+      <p class="subtitle">Libro de texto universitario de Inteligencia Artificial</p>
+      <dl class="book-meta">
+        <dt>Autores</dt>
+        <dd><a class="author-link" href="https://servicios.urjc.es/pdi/ver/francisco.rico" target="_blank" rel="noopener">Francisco Martín Rico</a> y <span class="author-name">Esther Aguado González</span></dd>
+        <dt>Versión</dt>
+        <dd>v0.1.0</dd>
+        <dt>Editorial</dt>
+        <dd>Intelligent Robotics Lab, URJC</dd>
+        <dt>Idioma</dt>
+        <dd>Español</dd>
+        <dt>Páginas</dt>
+        <dd>426</dd>
+        <dt>Licencia</dt>
+        <dd><a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a></dd>
+      </dl>
+      <p class="hero-desc">Un libro de texto para una asignatura introductoria de Inteligencia Artificial que no presenta la disciplina como una colección de algoritmos históricos, ni solo como los desarrollos más recientes, sino como los <strong>problemas fundamentales</strong> que debe resolver cualquier sistema inteligente: percibir, representar, razonar, predecir, decidir y actuar. Desde la búsqueda y la lógica hasta la probabilidad, los procesos de decisión de Markov y los <strong>modelos fundacionales</strong>, cada técnica se presenta como una forma distinta de responder a las mismas preguntas. Gratuito, en español, con diapositivas para cada tema y prácticas en Python.</p>
+      <div class="hero-actions">
+        <a class="button" href="pdf/inteligencia-artificial-libro.pdf" download="inteligencia-artificial-libro.pdf">&#8595;&nbsp; Descargar el libro (PDF)</a>
+        <a class="button button-secondary" href="#diapositivas">Diapositivas</a>
+        <a class="button button-secondary" href="#practicas">Prácticas</a>
+      </div>
+    </div>
+  </div>
+
+  <section id="sobre">
+    <h2>¿De qué trata este libro?</h2>
+    <p>La Inteligencia Artificial es una disciplina difícil de presentar de forma equilibrada. Sus fundamentos están en problemas clásicos de representación, búsqueda, razonamiento, planificación y toma de decisiones, pero su imagen pública actual la dominan el aprendizaje profundo, los modelos generativos y los grandes modelos de lenguaje. Entre ambos extremos hay una continuidad conceptual que se pierde cuando la materia se enseña como una sucesión de técnicas independientes.</p><p>Este libro nace para mostrar esa continuidad. Su hilo conductor es la idea de <strong>agente</strong>: un sistema que recibe información de un entorno, mantiene una representación de él y selecciona acciones para alcanzar sus objetivos. Un mismo ejemplo, un robot móvil que se desenvuelve en una casa, reaparece a lo largo del libro para mostrar cómo distintas técnicas resuelven partes distintas del mismo problema.</p><p>Está pensado para una asignatura de Inteligencia Artificial en estudios universitarios de informática, ingeniería o robótica. Presupone programación, algoritmos y estructuras de datos, e introduce progresivamente el formalismo matemático de cada tema. El aprendizaje automático aparece como uno de los mecanismos de un sistema inteligente, sin desarrollar los algoritmos de entrenamiento, que corresponden a una asignatura de <em>machine learning</em>.</p>
+  </section>
+
+  <section id="hilo">
+    <h2>Un hilo conductor: el agente</h2>
+    <p class="section-intro">Cada bloque del libro aporta una pieza al mismo agente. Las técnicas cambian; las preguntas que responden, no.</p>
+    <ol class="method-steps">
+      <li class="card"><span class="letter">B</span><strong>Búsqueda</strong><p>Explorar futuros posibles: de BFS y A* a la búsqueda local, los juegos y la generación de secuencias.</p></li>
+      <li class="card"><span class="letter">L</span><strong>Lógica</strong><p>Expresar explícitamente lo que se sabe del mundo y razonar con ello: lógica proposicional, primer orden y grafos de conocimiento.</p></li>
+      <li class="card"><span class="letter">P</span><strong>Probabilidad</strong><p>Razonar cuando la información es incompleta: redes bayesianas, modelos temporales y filtrado.</p></li>
+      <li class="card"><span class="letter">D</span><strong>Decisión</strong><p>Elegir qué hacer: utilidad esperada, procesos de decisión de Markov, value iteration y políticas.</p></li>
+      <li class="card"><span class="letter">A</span><strong>Aprendizaje</strong><p>Obtener los modelos a partir de datos: redes neuronales, modelos fundacionales, LLM y world models.</p></li>
+    </ol>
+  </section>
+
+  <section id="contenido">
+    <h2>Contenido</h2>
+    <p class="section-intro">Once capítulos en siete bloques, pensados para una asignatura cuatrimestral. Cada capítulo termina con lecturas complementarias y ejercicios; las soluciones están en un apéndice.</p>
+    <div class="parts-grid">
+      <div class="card">
+        <h3>Bloque I — ¿Qué significa construir un sistema inteligente?</h3>
+        <ul>
+          <li>1. Inteligencia Artificial: sistemas que perciben, razonan y actúan</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Bloque II — Agentes inteligentes</h3>
+        <ul>
+          <li>2. Agentes, entornos y toma de decisiones</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Bloque III — Búsqueda</h3>
+        <ul>
+          <li>3. Resolver problemas mediante búsqueda</li>
+          <li>4. Búsqueda informada y heurísticas</li>
+          <li>5. Más allá de A*: optimización, restricciones y exploración</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Bloque IV — Lógica y representación del conocimiento</h3>
+        <ul>
+          <li>6. Representación del conocimiento</li>
+          <li>7. Lógica de primer orden y grafos de conocimiento</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Bloque V — Incertidumbre</h3>
+        <ul>
+          <li>8. Razonamiento bajo incertidumbre</li>
+          <li>9. Modelos probabilísticos del mundo</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Bloque VI — Decisión</h3>
+        <ul>
+          <li>10. Decidir qué hacer</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Bloque VII — Modelos fundacionales y agentes modernos</h3>
+        <ul>
+          <li>11. IA moderna: modelos fundacionales, agentes y límites</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Apéndices</h3>
+        <ul>
+          <li>A. El escenario común: CasaRobot</li>
+          <li>B–F. Prácticas 0 a 4 de la asignatura</li>
+          <li>G. Soluciones a los ejercicios</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="ilustraciones">
+    <h2>El libro por dentro</h2>
+    <p class="section-intro">Cada sección se apoya en ilustraciones que explican una idea o un ejemplo concreto. Algunas de ellas:</p>
+    <div class="figures-grid">
+      <figure class="card figure-card">
+        <a href="img/figuras/ch9-sec_1_a.webp" target="_blank" rel="noopener"><img src="img/figuras/ch9-sec_1_a.webp" alt="De una distribución conjunta completa, con 2ⁿ entradas, a un modelo estructurado de piezas locales." loading="lazy" width="960" height="640" /></a>
+        <figcaption><span class="fig-chapter">Capítulo 9</span>De una distribución conjunta completa, con 2ⁿ entradas, a un modelo estructurado de piezas locales.</figcaption>
+      </figure>
+      <figure class="card figure-card">
+        <a href="img/figuras/ch9-sec_3_a.webp" target="_blank" rel="noopener"><img src="img/figuras/ch9-sec_3_a.webp" alt="Condicionar solo sobre los padres: de 15 a 8 parámetros en una red bayesiana." loading="lazy" width="960" height="640" /></a>
+        <figcaption><span class="fig-chapter">Capítulo 9</span>Condicionar solo sobre los padres: de 15 a 8 parámetros en una red bayesiana.</figcaption>
+      </figure>
+      <figure class="card figure-card">
+        <a href="img/figuras/ch10-sec_4_a.webp" target="_blank" rel="noopener"><img src="img/figuras/ch10-sec_4_a.webp" alt="Máxima utilidad esperada: la mejor acción puede salir mal y seguir siendo la mejor elección." loading="lazy" width="960" height="640" /></a>
+        <figcaption><span class="fig-chapter">Capítulo 10</span>Máxima utilidad esperada: la mejor acción puede salir mal y seguir siendo la mejor elección.</figcaption>
+      </figure>
+      <figure class="card figure-card">
+        <a href="img/figuras/ch10-sec_5_b.webp" target="_blank" rel="noopener"><img src="img/figuras/ch10-sec_5_b.webp" alt="Un plan es una secuencia fija; una política dice qué hacer en cada estado." loading="lazy" width="960" height="640" /></a>
+        <figcaption><span class="fig-chapter">Capítulo 10</span>Un plan es una secuencia fija; una política dice qué hacer en cada estado.</figcaption>
+      </figure>
+      <figure class="card figure-card">
+        <a href="img/figuras/ch11-sec_7_b.webp" target="_blank" rel="noopener"><img src="img/figuras/ch11-sec_7_b.webp" alt="Tool calling: el modelo propone una acción, pero otro componente la valida y la ejecuta." loading="lazy" width="960" height="640" /></a>
+        <figcaption><span class="fig-chapter">Capítulo 11</span>Tool calling: el modelo propone una acción, pero otro componente la valida y la ejecuta.</figcaption>
+      </figure>
+      <figure class="card figure-card">
+        <a href="img/figuras/ch11-sec_14_a.webp" target="_blank" rel="noopener"><img src="img/figuras/ch11-sec_14_a.webp" alt="La arquitectura completa de un agente inteligente, simbólico, probabilístico o aprendido." loading="lazy" width="960" height="640" /></a>
+        <figcaption><span class="fig-chapter">Capítulo 11</span>La arquitectura completa de un agente inteligente, simbólico, probabilístico o aprendido.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="diapositivas">
+    <h2>Diapositivas</h2>
+    <p class="section-intro">Una presentación por tema, con las mismas ilustraciones del libro. Haz clic en una diapositiva para descargar su PDF.</p>
+    <div class="slides-grid">
+      <div class="slide-card">
+        <a href="pdf/diapositivas/ia-tema-00.pdf" download="ia-tema-00.pdf">
+          <img class="slide-thumbnail" src="img/diapositivas/ia-tema-00.png" alt="Primera diapositiva: Presentación de la asignatura" loading="lazy" width="640" height="361" />
+          <div class="slide-info">
+            <span class="slide-label">Presentación</span>
+            <p class="slide-title">Presentación de la asignatura</p>
+            <span class="slide-dl">&#8595; Descargar PDF</span>
+          </div>
+        </a>
+      </div>
+      <div class="slide-card">
+        <a href="pdf/diapositivas/ia-tema-01.pdf" download="ia-tema-01.pdf">
+          <img class="slide-thumbnail" src="img/diapositivas/ia-tema-01.png" alt="Primera diapositiva: Inteligencia Artificial: sistemas que perciben, razonan y actúan" loading="lazy" width="640" height="361" />
+          <div class="slide-info">
+            <span class="slide-label">Tema 1</span>
+            <p class="slide-title">Inteligencia Artificial: sistemas que perciben, razonan y actúan</p>
+            <span class="slide-dl">&#8595; Descargar PDF</span>
+          </div>
+        </a>
+      </div>
+      <div class="slide-card">
+        <a href="pdf/diapositivas/ia-tema-02.pdf" download="ia-tema-02.pdf">
+          <img class="slide-thumbnail" src="img/diapositivas/ia-tema-02.png" alt="Primera diapositiva: Agentes, entornos y toma de decisiones" loading="lazy" width="640" height="361" />
+          <div class="slide-info">
+            <span class="slide-label">Tema 2</span>
+            <p class="slide-title">Agentes, entornos y toma de decisiones</p>
+            <span class="slide-dl">&#8595; Descargar PDF</span>
+          </div>
+        </a>
+      </div>
+      <div class="slide-card">
+        <a href="pdf/diapositivas/ia-tema-03.pdf" download="ia-tema-03.pdf">
+          <img class="slide-thumbnail" src="img/diapositivas/ia-tema-03.png" alt="Primera diapositiva: Resolver problemas mediante búsqueda" loading="lazy" width="640" height="361" />
+          <div class="slide-info">
+            <span class="slide-label">Tema 3</span>
+            <p class="slide-title">Resolver problemas mediante búsqueda</p>
+            <span class="slide-dl">&#8595; Descargar PDF</span>
+          </div>
+        </a>
+      </div>
+      <div class="slide-card">
+        <a href="pdf/diapositivas/ia-tema-04.pdf" download="ia-tema-04.pdf">
+          <img class="slide-thumbnail" src="img/diapositivas/ia-tema-04.png" alt="Primera diapositiva: Búsqueda informada y heurísticas" loading="lazy" width="640" height="361" />
+          <div class="slide-info">
+            <span class="slide-label">Tema 4</span>
+            <p class="slide-title">Búsqueda informada y heurísticas</p>
+            <span class="slide-dl">&#8595; Descargar PDF</span>
+          </div>
+        </a>
+      </div>
+      <div class="slide-card">
+        <a href="pdf/diapositivas/ia-tema-05.pdf" download="ia-tema-05.pdf">
+          <img class="slide-thumbnail" src="img/diapositivas/ia-tema-05.png" alt="Primera diapositiva: Más allá de A*: optimización, restricciones y exploración" loading="lazy" width="640" height="361" />
+          <div class="slide-info">
+            <span class="slide-label">Tema 5</span>
+            <p class="slide-title">Más allá de A*: optimización, restricciones y exploración</p>
+            <span class="slide-dl">&#8595; Descargar PDF</span>
+          </div>
+        </a>
+      </div>
+      <div class="slide-card">
+        <a href="pdf/diapositivas/ia-tema-06.pdf" download="ia-tema-06.pdf">
+          <img class="slide-thumbnail" src="img/diapositivas/ia-tema-06.png" alt="Primera diapositiva: Representación del conocimiento" loading="lazy" width="640" height="361" />
+          <div class="slide-info">
+            <span class="slide-label">Tema 6</span>
+            <p class="slide-title">Representación del conocimiento</p>
+            <span class="slide-dl">&#8595; Descargar PDF</span>
+          </div>
+        </a>
+      </div>
+      <div class="slide-card">
+        <a href="pdf/diapositivas/ia-tema-07.pdf" download="ia-tema-07.pdf">
+          <img class="slide-thumbnail" src="img/diapositivas/ia-tema-07.png" alt="Primera diapositiva: Lógica de primer orden y grafos de conocimiento" loading="lazy" width="640" height="361" />
+          <div class="slide-info">
+            <span class="slide-label">Tema 7</span>
+            <p class="slide-title">Lógica de primer orden y grafos de conocimiento</p>
+            <span class="slide-dl">&#8595; Descargar PDF</span>
+          </div>
+        </a>
+      </div>
+      <div class="slide-card">
+        <a href="pdf/diapositivas/ia-tema-08.pdf" download="ia-tema-08.pdf">
+          <img class="slide-thumbnail" src="img/diapositivas/ia-tema-08.png" alt="Primera diapositiva: Razonamiento bajo incertidumbre" loading="lazy" width="640" height="361" />
+          <div class="slide-info">
+            <span class="slide-label">Tema 8</span>
+            <p class="slide-title">Razonamiento bajo incertidumbre</p>
+            <span class="slide-dl">&#8595; Descargar PDF</span>
+          </div>
+        </a>
+      </div>
+      <div class="slide-card">
+        <a href="pdf/diapositivas/ia-tema-09.pdf" download="ia-tema-09.pdf">
+          <img class="slide-thumbnail" src="img/diapositivas/ia-tema-09.png" alt="Primera diapositiva: Modelos probabilísticos del mundo" loading="lazy" width="640" height="361" />
+          <div class="slide-info">
+            <span class="slide-label">Tema 9</span>
+            <p class="slide-title">Modelos probabilísticos del mundo</p>
+            <span class="slide-dl">&#8595; Descargar PDF</span>
+          </div>
+        </a>
+      </div>
+      <div class="slide-card">
+        <a href="pdf/diapositivas/ia-tema-10.pdf" download="ia-tema-10.pdf">
+          <img class="slide-thumbnail" src="img/diapositivas/ia-tema-10.png" alt="Primera diapositiva: Decidir qué hacer" loading="lazy" width="640" height="361" />
+          <div class="slide-info">
+            <span class="slide-label">Tema 10</span>
+            <p class="slide-title">Decidir qué hacer</p>
+            <span class="slide-dl">&#8595; Descargar PDF</span>
+          </div>
+        </a>
+      </div>
+      <div class="slide-card">
+        <a href="pdf/diapositivas/ia-tema-11.pdf" download="ia-tema-11.pdf">
+          <img class="slide-thumbnail" src="img/diapositivas/ia-tema-11.png" alt="Primera diapositiva: IA moderna: modelos fundacionales, agentes y límites" loading="lazy" width="640" height="361" />
+          <div class="slide-info">
+            <span class="slide-label">Tema 11</span>
+            <p class="slide-title">IA moderna: modelos fundacionales, agentes y límites</p>
+            <span class="slide-dl">&#8595; Descargar PDF</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="practicas">
+    <h2>Prácticas</h2>
+    <p class="section-intro">Cinco prácticas en Python sobre un mismo escenario, <strong>CasaRobot</strong>: una casa generada con habitaciones, pasillos y objetos, en la que un robot se mueve, detecta objetos y choca contra las paredes. Cada práctica trabaja un tipo de razonamiento distinto sobre el mismo robot, y el libro dedica un apéndice a cada una. Los enunciados y el código de partida están en GitHub.</p>
+    <ul class="practicas">
+      <li class="card practica">
+        <span class="practica-num">P0</span>
+        <div><strong>Familiarización con CasaRobot</strong> <span class="tag">Preparación</span>
+        <p>Aprender la API del escenario: la casa, el robot y sus sensores.</p></div>
+      </li>
+      <li class="card practica">
+        <span class="practica-num">P1</span>
+        <div><strong>Planificación de rutas y cobertura</strong> <span class="tag">Búsqueda</span>
+        <p>Planificar rutas y rondas de inspección con DFS, BFS, coste uniforme y A*.</p></div>
+      </li>
+      <li class="card practica">
+        <span class="practica-num">P2</span>
+        <div><strong>El robot lógico</strong> <span class="tag">Lógica y SAT</span>
+        <p>Planificar por inferencia lógica con un solver SAT (DPLL) propio, en lugar de con búsqueda.</p></div>
+      </li>
+      <li class="card practica">
+        <span class="practica-num">P3</span>
+        <div><strong>¿Qué habitación es esta?</strong> <span class="tag">Redes bayesianas</span>
+        <p>Inferir el tipo de habitación a partir de un detector de objetos ruidoso con una red bayesiana.</p></div>
+      </li>
+      <li class="card practica">
+        <span class="practica-num">P4</span>
+        <div><strong>Localización con HMM y decisión</strong> <span class="tag">HMM y MDP</span>
+        <p>Localizarse con un sensor ruidoso y llegar a un objetivo con value iteration, decidiendo sobre la creencia.</p></div>
+      </li>
+    </ul>
+    <p><a class="button button-gold" href="https://github.com/Docencia-fmrico/Practicas_IA_2026_enunciados" target="_blank" rel="noopener">Enunciados y código en GitHub &#8599;</a></p>
+  </section>
+
+  <section id="lecturas">
+    <h2>Lecturas complementarias</h2>
+    <p>Cada capítulo termina con una sección de lecturas que remite a secciones concretas de <a href="https://aima.cs.berkeley.edu/3rd-ed/" target="_blank" rel="noopener"><em>Artificial Intelligence: A Modern Approach</em></a>, de Stuart Russell y Peter Norvig, en su <strong>tercera edición</strong> (Prentice Hall, 2010). Las referencias indican qué conceptos ampliar, qué tratamiento más formal consultar y qué estudiar con más profundidad, y se clasifican en lecturas <em>indispensables</em>, <em>de ampliación</em> y <em>opcionales</em>. Los números de sección corresponden a la tercera edición: otras ediciones, incluida la cuarta, los numeran de otra forma.</p>
+  </section>
+
+  <section id="faq" class="faq">
+    <h2>Preguntas frecuentes</h2>
+    <details>
+      <summary>¿A quién va dirigido el libro?</summary>
+      <p>A estudiantes de una asignatura introductoria de Inteligencia Artificial en grados de informática, ingeniería o robótica, y a cualquiera que quiera entender los fundamentos de la IA más allá de una tecnología concreta.</p>
+    </details>
+    <details>
+      <summary>¿Qué conocimientos previos necesito?</summary>
+      <p>Programación, algoritmos y estructuras de datos. El formalismo matemático (lógica, probabilidad, decisión) se introduce progresivamente en cada tema.</p>
+    </details>
+    <details>
+      <summary>¿Se puede descargar el libro?</summary>
+      <p>Sí. El PDF del libro y las diapositivas se descargan gratuitamente desde esta página y se pueden compartir bajo la licencia CC BY-NC-ND 4.0.</p>
+    </details>
+    <details>
+      <summary>¿Hay diapositivas y prácticas?</summary>
+      <p>Sí. Hay una presentación por tema, con las ilustraciones del libro, y cinco prácticas en Python sobre el escenario CasaRobot, con enunciados, código de partida y autograder.</p>
+    </details>
+    <details>
+      <summary>¿Trata los modelos de lenguaje y la IA generativa?</summary>
+      <p>Sí. El último capítulo cubre redes neuronales, representaciones aprendidas, modelos fundacionales, Transformers, RAG, tool calling, agentes basados en LLM y world models, y los conecta con los fundamentos del resto del libro.</p>
+    </details>
+    <details>
+      <summary>¿Es un libro de machine learning?</summary>
+      <p>No. El aprendizaje automático aparece como uno de los mecanismos de un sistema inteligente: qué puede aprender un sistema y cómo se integra lo aprendido con el razonamiento, la búsqueda o la decisión. Los algoritmos de entrenamiento corresponden a una asignatura específica.</p>
+    </details>
+    <details>
+      <summary>¿Qué relación tiene con el libro de Russell y Norvig?</summary>
+      <p>Es un libro independiente. Cada capítulo indica qué secciones de la tercera edición de Artificial Intelligence: A Modern Approach sirven para ampliar lo estudiado.</p>
+    </details>
+  </section>
+
+  <section id="citar">
+    <h2>Cómo citar</h2>
+    <p class="section-intro">Si usas este libro en tu docencia o investigación, puedes citarlo así:</p>
+    <div class="bibtex-wrapper">
+      <button class="bibtex-copy" type="button" onclick="copyBibtex()">Copiar</button>
+      <pre class="bibtex-block" id="bibtex-entry">@book{martinrico2026ia,
+  author    = {Mart{\'{i}}n Rico, Francisco and Aguado Gonz{\'{a}}lez, Esther},
+  title     = {Inteligencia Artificial},
+  subtitle  = {Libro de texto universitario de Inteligencia Artificial},
+  publisher = {Intelligent Robotics Lab, Universidad Rey Juan Carlos},
+  year      = {2026},
+  note      = {v0.1.0},
+  url       = {https://intelligentroboticslabs.github.io/book_ia_web/},
+  license   = {CC BY-NC-ND 4.0}
+}</pre>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <p>&copy; 2026 <a class="author-link" href="https://servicios.urjc.es/pdi/ver/francisco.rico" target="_blank" rel="noopener">Francisco Martín Rico</a> y <span class="author-name">Esther Aguado González</span> &mdash;
+      distribuido bajo la licencia <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a>.</p>
+    <p><a href="https://intelligentroboticslab.gsyc.urjc.es/" target="_blank" rel="noopener">Intelligent Robotics Lab</a> — Universidad Rey Juan Carlos (URJC)</p>
+  </div>
+</footer>
+
+<script>
+function copyBibtex() {
+  const text = document.getElementById('bibtex-entry').textContent;
+  navigator.clipboard.writeText(text).then(function () {
+    const btn = document.querySelector('.bibtex-copy');
+    btn.innerHTML = '&#10003; Copiado';
+    btn.classList.add('copied');
+    setTimeout(function () { btn.textContent = 'Copiar'; btn.classList.remove('copied'); }, 2000);
+  });
+}
+</script>
+</body>
+</html>
