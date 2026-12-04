@@ -252,32 +252,6 @@ section .section-intro {
 .parts-grid h3 { margin: 0 0 0.5rem 0; color: var(--primary); font-size: 1.02rem; }
 .parts-grid ul { margin: 0; padding-left: 1.25rem; color: #475569; font-size: 0.97rem; line-height: 1.7; }
 
-/* ── ILUSTRACIONES ── */
-.figures-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-  gap: 1.25rem;
-}
-.figure-card { margin: 0; overflow: hidden; display: flex; flex-direction: column; }
-.figure-card img {
-  width: 100%;
-  height: auto;
-  aspect-ratio: 3/2;
-  display: block;
-  background: #ffffff;
-  border-bottom: 1px solid var(--border);
-}
-.figure-card figcaption { padding: 0.75rem 0.95rem 0.9rem; font-size: 0.9rem; color: #334155; }
-.fig-chapter {
-  display: block;
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.07em;
-  text-transform: uppercase;
-  color: var(--gold);
-  margin-bottom: 0.15rem;
-}
-
 /* ── DIAPOSITIVAS ── */
 .slides-grid {
   display: grid;

@@ -105,24 +105,6 @@ PARTS = [
                    'G. Soluciones a los ejercicios']),
 ]
 
-GALLERY_H = 'El libro por dentro'
-GALLERY_INTRO = ('Cada sección se apoya en ilustraciones que explican una idea o un ejemplo '
-                 'concreto. Algunas de ellas:')
-GALLERY = [
-    ('img/figuras/ch9-sec_1_a.webp', 'De una distribución conjunta completa, con 2ⁿ entradas, a un '
-     'modelo estructurado de piezas locales.', 'Capítulo 9'),
-    ('img/figuras/ch9-sec_3_a.webp', 'Condicionar solo sobre los padres: de 15 a 8 parámetros en '
-     'una red bayesiana.', 'Capítulo 9'),
-    ('img/figuras/ch10-sec_4_a.webp', 'Máxima utilidad esperada: la mejor acción puede salir mal y '
-     'seguir siendo la mejor elección.', 'Capítulo 10'),
-    ('img/figuras/ch10-sec_5_b.webp', 'Un plan es una secuencia fija; una política dice qué hacer '
-     'en cada estado.', 'Capítulo 10'),
-    ('img/figuras/ch11-sec_7_b.webp', 'Tool calling: el modelo propone una acción, pero otro '
-     'componente la valida y la ejecuta.', 'Capítulo 11'),
-    ('img/figuras/ch11-sec_14_a.webp', 'La arquitectura completa de un agente inteligente, '
-     'simbólico, probabilístico o aprendido.', 'Capítulo 11'),
-]
-
 SLIDES_H = 'Diapositivas'
 SLIDES_INTRO = ('Una presentación por tema, con las mismas ilustraciones del libro. Haz clic en una '
                 'diapositiva para descargar su PDF.')
@@ -264,10 +246,6 @@ def page():
         '      <div class="card">\n        <h3>' + esc(t) + '</h3>\n        <ul>\n' +
         '\n'.join(f'          <li>{esc(c)}</li>' for c in cs) + '\n        </ul>\n      </div>'
         for t, cs in PARTS)
-    gallery = '\n'.join(f'''      <figure class="card figure-card">
-        <a href="{src}" target="_blank" rel="noopener"><img src="{src}" alt="{attr(cap)}" loading="lazy" width="960" height="640" /></a>
-        <figcaption><span class="fig-chapter">{ch}</span>{esc(cap)}</figcaption>
-      </figure>''' for src, cap, ch in GALLERY)
     slides = []
     for n, t in enumerate(SLIDES):
         nn = f'{n:02d}'
@@ -393,14 +371,6 @@ def page():
     <p class="section-intro">{esc(CONTENTS_INTRO)}</p>
     <div class="parts-grid">
 {parts}
-    </div>
-  </section>
-
-  <section id="ilustraciones">
-    <h2>{GALLERY_H}</h2>
-    <p class="section-intro">{esc(GALLERY_INTRO)}</p>
-    <div class="figures-grid">
-{gallery}
     </div>
   </section>
 
