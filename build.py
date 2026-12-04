@@ -15,6 +15,9 @@ AUTHOR_URL = 'https://fmrico.github.io/'
 LAB_URL = 'https://intelligentroboticslab.gsyc.urjc.es/'
 LICENSE_URL = 'https://creativecommons.org/licenses/by-nc-nd/4.0/'
 PRACTICAS_URL = 'https://github.com/Docencia-fmrico/Practicas_IA_2026_enunciados'
+HD_URL = ('https://urjc-my.sharepoint.com/:f:/r/personal/francisco_rico_urjc_es/_layouts/15/onedrive.aspx'
+          '?id=%2Fpersonal%2Ffrancisco%5Frico%5Furjc%5Fes%2FDocuments%2Fpublic%2FLibro%2DIA'
+          '&share=cgqGPYXu0nCNRp067J07dROwEgUDpClc0EzfpFA9dj1H%2D4tiYQ')
 AIMA_URL = 'https://aima.cs.berkeley.edu/3rd-ed/'
 VERSION = '0.1.0'
 UPDATED = '2026-12-04'
@@ -161,7 +164,9 @@ FAQ = [
      'formalismo matemático (lógica, probabilidad, decisión) se introduce progresivamente en cada '
      'tema.'),
     ('¿Se puede descargar el libro?', 'Sí. Es un libro abierto: el PDF del libro y las '
-     'diapositivas se descargan desde esta página y se pueden compartir bajo la licencia CC BY-NC-ND 4.0.'),
+     'diapositivas se descargan desde esta página y se pueden compartir bajo la licencia CC BY-NC-ND 4.0. Para ahorrar espacio, '
+     'estos PDF están comprimidos; en la carpeta de OneDrive enlazada en esta página hay una '
+     'versión en alta resolución, con las figuras a su calidad original.'),
     ('¿Hay diapositivas y prácticas?', 'Sí. Hay una presentación por tema, con las ilustraciones '
      'del libro, y cinco prácticas en Python sobre el escenario CasaRobot, con enunciados, código '
      'de partida y autograder.'),
@@ -350,6 +355,7 @@ def page():
         <a class="button button-secondary" href="#diapositivas">Diapositivas</a>
         <a class="button button-gold" href="{PRACTICAS_URL}" target="_blank" rel="noopener">Enunciados en GitHub &#8599;</a>
       </div>
+      <p class="hd-note">¿Necesitas las figuras con más detalle? <a href="{HD_URL}" target="_blank" rel="noopener">Versión en alta resolución del libro y las diapositivas &#8599;</a> (OneDrive, libro de 378&nbsp;MB).</p>
     </div>
   </div>
 
@@ -376,7 +382,7 @@ def page():
 
   <section id="diapositivas">
     <h2>{SLIDES_H}</h2>
-    <p class="section-intro">{esc(SLIDES_INTRO)}</p>
+    <p class="section-intro">{esc(SLIDES_INTRO)} Las diapositivas en alta resolución están en <a href="{HD_URL}" target="_blank" rel="noopener">esta carpeta de OneDrive &#8599;</a>.</p>
     <div class="slides-grid">
 {chr(10).join(slides)}
     </div>
