@@ -3,7 +3,7 @@
 Web del libro de texto universitario **Inteligencia Artificial**, de Francisco Martín Rico y
 Esther Aguado González, con el PDF del libro y las diapositivas de cada tema.
 
-Web: https://intelligentroboticslabs.github.io/book_ia_web/
+Web: https://intelligentroboticslab.gsyc.urjc.es/book_ia_web/
 
 ## Estructura
 

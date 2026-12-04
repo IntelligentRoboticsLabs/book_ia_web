@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://intelligentroboticslabs.github.io/book_ia_web/sitemap.xml
+Sitemap: https://intelligentroboticslab.gsyc.urjc.es/book_ia_web/sitemap.xml

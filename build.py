@@ -10,7 +10,7 @@ import html
 import json
 import os
 
-BASE = 'https://intelligentroboticslabs.github.io/book_ia_web/'
+BASE = 'https://intelligentroboticslab.gsyc.urjc.es/book_ia_web/'
 AUTHOR_URL = 'https://servicios.urjc.es/pdi/ver/francisco.rico'
 LAB_URL = 'https://intelligentroboticslab.gsyc.urjc.es/'
 LICENSE_URL = 'https://creativecommons.org/licenses/by-nc-nd/4.0/'
@@ -204,7 +204,7 @@ BIBTEX = """@book{martinrico2026ia,
   publisher = {Intelligent Robotics Lab, Universidad Rey Juan Carlos},
   year      = {2026},
   note      = {v0.1.0},
-  url       = {https://intelligentroboticslabs.github.io/book_ia_web/},
+  url       = {https://intelligentroboticslab.gsyc.urjc.es/book_ia_web/},
   license   = {CC BY-NC-ND 4.0}
 }"""
 
