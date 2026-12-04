@@ -37,7 +37,7 @@ KEYWORDS = ('inteligencia artificial, libro inteligencia artificial, libro IA, I
             'filtrado, MDP, value iteration, utilidad, modelos fundacionales, LLM, Transformers, RAG, '
             'agentes basados en LLM, world models, diapositivas, prácticas, robótica')
 
-AUTHORS = [('Francisco Martín Rico', AUTHOR_URL), ('Esther Aguado González', None)]
+AUTHORS = [('Francisco Martín Rico', AUTHOR_URL), ('Esther Aguado González', 'https://servicios.urjc.es/pdi/ver/esther.aguado')]
 
 INTRO = ('Un libro de texto para una asignatura introductoria de Inteligencia Artificial que no '
          'presenta la disciplina como una colección de algoritmos históricos, ni solo como los '
